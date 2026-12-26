@@ -1,0 +1,409 @@
+{
+  "models/cp/basic/vietnamese_problem.py": {
+    "source": "examples/cp/basic/vietnamese_problem.py",
+    "kind": "executed",
+    "note": "Feasibility problem: CP Optimizer finds a solution as well; the solution of the port is checked in plain Python.",
+    "expected": {
+      "objective": 66.0,
+      "all_different": true
+    }
+  },
+  "models/cp/basic/trimloss.py": {
+    "source": "examples/cp/basic/trimloss.py",
+    "kind": "executed",
+    "note": "The text upstream says at most 6 pieces per pattern, the code uses 5; the port follows the code.",
+    "expected": {
+      "objective": 15.2
+    }
+  },
+  "models/cp/basic/sudoku.py": {
+    "source": "examples/cp/basic/sudoku.py",
+    "kind": "derived",
+    "note": "CP-SAT shows that the puzzle of the script has one solution; the puzzle of the notebook has several, so its grid is not compared.",
+    "expected": {
+      "objective": 0,
+      "grids": {
+        "script": [
+          "571862349",
+          "829413756",
+          "463597218",
+          "937258461",
+          "256941873",
+          "184736592",
+          "618374925",
+          "792185634",
+          "345629187"
+        ]
+      }
+    }
+  },
+  "models/cp/basic/steelmill.py": {
+    "source": "examples/cp/basic/steelmill.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 0
+    }
+  },
+  "models/cp/basic/n_queen.py": {
+    "source": "examples/cp/basic/n_queen.py",
+    "kind": "executed",
+    "note": "Feasibility problem: CP Optimizer finds a solution as well; the solution of the port is checked in plain Python.",
+    "expected": {
+      "objective": 0,
+      "queens": 8,
+      "attacks": 0
+    }
+  },
+  "models/cp/basic/light_up.py": {
+    "source": "examples/cp/basic/light_up.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 68
+    }
+  },
+  "models/cp/basic/latin_square.py": {
+    "source": "examples/cp/basic/latin_square.py",
+    "kind": "executed",
+    "note": "Feasibility problem: CP Optimizer finds a solution as well; the solution of the port is checked in plain Python.",
+    "expected": {
+      "objective": 0,
+      "valid_lines": 34
+    }
+  },
+  "models/cp/basic/latin_cube.py": {
+    "source": "examples/cp/basic/latin_cube.py",
+    "kind": "executed",
+    "note": "Feasibility problem: CP Optimizer finds a solution as well; the solution of the port is checked in plain Python.",
+    "expected": {
+      "objective": 0,
+      "valid_lines": 120
+    }
+  },
+  "models/cp/basic/facility.py": {
+    "source": "examples/cp/basic/facility.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 1383
+    }
+  },
+  "models/cp/basic/color.py": {
+    "source": "examples/cp/basic/color.py",
+    "kind": "executed",
+    "note": "Feasibility problem: CP Optimizer finds a solution as well; the solution of the port is checked in plain Python.",
+    "expected": {
+      "objective": 0,
+      "conflicts": 0
+    }
+  },
+  "models/cp/basic/golomb_ruler.py": {
+    "source": "examples/cp/basic/golomb_ruler.py",
+    "kind": "executed",
+    "note": "order_7 is the notebook, rulers_7 the output of golomb_ruler_all_solutions.py.",
+    "expected": {
+      "objective": 34,
+      "order_7": 25,
+      "rulers_7": [
+        [
+          0,
+          1,
+          4,
+          10,
+          18,
+          23,
+          25
+        ],
+        [
+          0,
+          1,
+          7,
+          11,
+          20,
+          23,
+          25
+        ],
+        [
+          0,
+          1,
+          11,
+          16,
+          19,
+          23,
+          25
+        ],
+        [
+          0,
+          2,
+          3,
+          10,
+          16,
+          21,
+          25
+        ],
+        [
+          0,
+          2,
+          7,
+          13,
+          21,
+          22,
+          25
+        ]
+      ]
+    }
+  },
+  "models/cp/basic/linear_peg_solitaire.py": {
+    "source": "examples/cp/basic/linear_peg_solitaire.py",
+    "kind": "derived",
+    "note": "The instance is above the size limit of the free CP Optimizer (3 instead of 6 pegs per side run and are feasible). Breadth-first search confirms that the swap takes 48 moves.",
+    "expected": {
+      "objective": 0,
+      "moves": 48,
+      "final": "BBBBBB.RRRRRR"
+    }
+  },
+  "models/cp/basic/hitori.py": {
+    "source": "examples/cp/basic/hitori.py",
+    "kind": "derived",
+    "note": "Puzzle 3 is above the size limit of the free CP Optimizer. CP-SAT finds the same grids and shows that they are unique.",
+    "expected": {
+      "objective": 0,
+      "puzzle_2": [
+        "X.X...X.",
+        ".....X..",
+        "X..X....",
+        "..X..X.X",
+        ".X.X....",
+        "X...X..X",
+        ".X......",
+        "....X.X."
+      ],
+      "puzzle_3": [
+        "....X....X...X.",
+        ".X...X.X....X..",
+        "..X.X.X...X....",
+        ".X.X...X.X.X..X",
+        "....X.X.X...X..",
+        ".X.X......X...X",
+        "X....X.X.X.X...",
+        "...X..X.....X..",
+        ".X...X..X....X.",
+        "X..X..X..X.X..X",
+        "..X..X..X.X....",
+        ".X..X..X....X..",
+        "X.X..X...X...X.",
+        "...X..X.X.X.X..",
+        "X....X.....X..X"
+      ]
+    }
+  },
+  "models/cp/basic/plant_location.py": {
+    "source": "examples/cp/basic/plant_location_with_kpis.py",
+    "kind": "derived",
+    "note": "First 40 of 90 customers, solved with CP-SAT. CP Optimizer on the full instance stops at 70119 (bound 69250) after 90 seconds.",
+    "expected": {
+      "objective": 21341
+    }
+  },
+  "models/cp/basic/cvrptw.py": {
+    "source": "examples/cp/basic/cvrptw.py",
+    "kind": "derived",
+    "note": "Above the size limit of the free CP Optimizer; CP-SAT proves 191.3, which is also the optimum in the literature.",
+    "expected": {
+      "objective": 191.3,
+      "trucks": 3
+    }
+  },
+  "models/cp/basic/truck_fleet.py": {
+    "source": "examples/cp/basic/truck_fleet.py",
+    "kind": "derived",
+    "note": "CP Optimizer finds (26, 13) without a proof, CP-SAT proves it.",
+    "expected": {
+      "objective": 26,
+      "deliveries": 13
+    }
+  },
+  "models/cp/basic/house_building.py": {
+    "source": "examples/cp/basic/house_building.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 380
+    }
+  },
+  "models/cp/basic/cutting_stock_with_flexible_length.py": {
+    "source": "examples/cp/basic/Cutting_stock_with_flexible_length.py",
+    "kind": "derived",
+    "note": "CP Optimizer finds 727 without a proof, CP-SAT proves it.",
+    "expected": {
+      "objective": 727
+    }
+  },
+  "models/cp/basic/kmeans.py": {
+    "source": "examples/cp/basic/kmeans.py",
+    "kind": "derived",
+    "note": "20 points and 3 clusters instead of 500 and 5 (too large for the free CP Optimizer and for a proof); reference by enumeration of all clusters.",
+    "expected": {
+      "objective": 0.7291710539225416
+    }
+  },
+  "models/cp/visu/house_building_basic.py": {
+    "source": "examples/cp/visu/house_building_basic.py",
+    "kind": "executed",
+    "note": "Feasibility problem: CP Optimizer finds a solution as well; the solution of the port is checked in plain Python.",
+    "expected": {
+      "objective": 0,
+      "violated_precedences": 0
+    }
+  },
+  "models/cp/visu/house_building_time.py": {
+    "source": "examples/cp/visu/house_building_time.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 5000
+    }
+  },
+  "models/cp/visu/house_building_optional.py": {
+    "source": "examples/cp/visu/house_building_optional.py",
+    "kind": "published",
+    "note": "Saved output of cp/jupyter/scheduling_tuto.ipynb (\"Cost will be 360\"). The free CP Optimizer also finds 360 but only bounds it by 372; the MIP proves it.",
+    "expected": {
+      "objective": 360
+    }
+  },
+  "models/cp/visu/house_building_cumul.py": {
+    "source": "examples/cp/visu/house_building_cumul.py",
+    "kind": "published",
+    "note": "Saved output of cp/jupyter/scheduling_tuto.ipynb (\"Cost will be 285\"). The free CP Optimizer also finds 285 but only bounds it by 262; the MIP proves it. The script ignores the release dates that the notebook applies.",
+    "expected": {
+      "objective": 285
+    }
+  },
+  "models/cp/visu/house_building_calendar.py": {
+    "source": "examples/cp/visu/house_building_calendar.py",
+    "kind": "executed",
+    "note": "The script creates forbid_start and forbid_end expressions without adding them to the model; the notebook adds them and also gets 638.",
+    "expected": {
+      "objective": 638
+    }
+  },
+  "models/cp/visu/house_building_state.py": {
+    "source": "examples/cp/visu/house_building_state.py",
+    "kind": "derived",
+    "note": "First two of five houses, solved with CP-SAT. For all five CP Optimizer finds 381 with bound 379.",
+    "expected": {
+      "objective": 161
+    }
+  },
+  "models/cp/visu/setup_costs.py": {
+    "source": "examples/cp/visu/setup_costs.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 0
+    }
+  },
+  "models/cp/visu/setup_times.py": {
+    "source": "examples/cp/visu/setup_times.py",
+    "kind": "derived",
+    "note": "CP Optimizer finds 248 (bound 19), CP-SAT proves it. The script uses TASK_DUR_M1 for both machines.",
+    "expected": {
+      "objective": 248
+    }
+  },
+  "models/cp/visu/rcpsp.py": {
+    "source": "examples/cp/visu/rcpsp.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 69
+    }
+  },
+  "models/cp/visu/rcpsp_multi_mode.py": {
+    "source": "examples/cp/visu/rcpsp_multi_mode.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 40
+    }
+  },
+  "models/cp/visu/squaring_square.py": {
+    "source": "examples/cp/visu/squaring_square.py",
+    "kind": "executed",
+    "note": "13 x 13 square with 11 squares instead of 112 x 112 with 21. Feasibility problem: CP Optimizer finds a solution as well; the solution of the port is checked in plain Python.",
+    "expected": {
+      "objective": 0,
+      "covered_cells": 169,
+      "overlapping_cells": 0,
+      "squares": [
+        7,
+        6,
+        6,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1
+      ]
+    }
+  },
+  "models/cp/visu/open_shop.py": {
+    "source": "examples/cp/visu/open_shop.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 1057
+    }
+  },
+  "models/cp/visu/job_shop_basic.py": {
+    "source": "examples/cp/visu/job_shop_basic.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 55
+    }
+  },
+  "models/cp/visu/flow_shop.py": {
+    "source": "examples/cp/visu/flow_shop.py",
+    "kind": "derived",
+    "note": "First 7 of 20 jobs, solved with CP-SAT. CP Optimizer proves 1125 for all 20 jobs, which the MIP cannot.",
+    "expected": {
+      "objective": 668
+    }
+  },
+  "models/cp/visu/flow_shop_permutation.py": {
+    "source": "examples/cp/visu/flow_shop_permutation.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 1136
+    }
+  },
+  "models/cp/visu/job_shop_flexible.py": {
+    "source": "examples/cp/visu/job_shop_flexible.py",
+    "kind": "derived",
+    "note": "First 8 of 20 jobs, solved with CP-SAT; the full instance is above the size limit of the free CP Optimizer.",
+    "expected": {
+      "objective": 167
+    }
+  },
+  "models/cp/visu/job_shop_stochastic.py": {
+    "source": "examples/cp/visu/job_shop_stochastic.py",
+    "kind": "published",
+    "note": "Optimal value stated in the docstring of the script.",
+    "expected": {
+      "objective": 4648.4
+    }
+  },
+  "models/cp/jupyter/sports_scheduling.py": {
+    "source": "examples/cp/jupyter/sports_scheduling.ipynb",
+    "kind": "derived",
+    "note": "CP Optimizer finds 1200 (bound 1700), CP-SAT proves it.",
+    "expected": {
+      "objective": 1200
+    }
+  },
+  "models/cp/jupyter/scheduling_tuto.py": {
+    "source": "examples/cp/jupyter/scheduling_tuto.ipynb",
+    "kind": "executed",
+    "note": "Chapter with travel times (mdl2) and four of the five houses (oracle/variants.json). With five houses CP Optimizer proves 13852; the notebook stops after 30000 fails and publishes 17065. The MIP finds 13852 as well but needs more than three minutes for the proof.",
+    "expected": {
+      "objective": 13718
+    }
+  }
+}

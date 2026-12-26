@@ -1,0 +1,15 @@
+{
+  "diet_continuous": ["mp/modeling/diet.py", [["ints=True", "ints=False"]]],
+  "diet_max_cost": ["mp/modeling/diet.py", [["ints=True", "ints=False"], ["mdl.add_range(n.qmin,", "mdl.add_range(0,"], ["mdl.minimize(total_cost)", "mdl.maximize(total_cost)"]]],
+  "ucp": ["mp/jupyter/ucp_pandas.ipynb", [["r.production[0]", "r.production.iloc[0]"], ["r.in_use[t]", "r.in_use.iloc[t]"], ["explore_ucp(nb_iters=50)", "explore_ucp(nb_iters=4)"]]],
+  "chicago_coffee_shops": ["mp/jupyter/chicago_coffee_shops.ipynb", [["import folium", "pass"], ["libraries = build_libraries_from_url('https://data.cityofchicago.org/api/views/x8fc-8rcq/rows.json?accessType=DOWNLOAD')", "import json, os\nlibraries = [NamedPoint(f'P_{r[0]}_{k}', r[2], r[1]) for k, r in enumerate(json.load(open(os.environ['PORT_DATA'] + '/chicago_libraries.json'))['libraries'])]"]]],
+  "green_truck": ["mp/jupyter/green_truck.ipynb", [["r = requests.get(\"https://github.com/vberaudi/utwt/blob/master/trucking.json?raw=true\")\njson_data = json.loads(r.text, parse_float=decimal.Decimal )", "import os\njson_data = json.load(open(os.environ['PORT_DATA'] + '/trucking.json'))"]]],
+  "hearts_9": ["mp/callbacks/incumbent_callback.py", [["11", "9"]]],
+  "hearts_5": ["mp/callbacks/incumbent_callback.py", [["11", "5"]]],
+  "efficient_100": ["mp/jupyter/efficient.ipynb", [["with ContextTimer(\"bench7 size={0}\".format(N)):\n    build_bench_model7(N)", "build_bench_model7(100).solve()"], ["sizes = [100, 300, 600, 1000, 3000, 5000]", "sizes = [100]"]]],
+  "kmeans_20": ["cp/basic/kmeans.py", [["n, d, k, sd = 500, 2, 5, 1234", "n, d, k, sd = 20, 2, 3, 1234"]]],
+  "hitori_2": ["cp/basic/hitori.py", [["PUZZLE = HITORI_PROBLEM_3", "PUZZLE = HITORI_PROBLEM_2"]]],
+  "peg_solitaire_3": ["cp/basic/linear_peg_solitaire.py", [["NB_PEGS = 6", "NB_PEGS = 3"]]],
+  "squaring_square_13": ["cp/visu/squaring_square.py", [["SIZE_SQUARE = 112", "SIZE_SQUARE = 13"], ["[50, 42, 37, 35, 33, 29, 27, 25, 24, 19, 18, 17, 16, 15, 11, 9, 8, 7, 6, 4, 2]", "[7, 6, 6, 4, 3, 3, 2, 2, 2, 1, 1]"]]],
+  "scheduling_tuto_4": ["cp/jupyter/scheduling_tuto.ipynb", [["NbHouses = 5", "NbHouses = 4"]]]
+}

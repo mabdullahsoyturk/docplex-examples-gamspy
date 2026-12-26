@@ -1,0 +1,361 @@
+{
+  "models/mp/modeling/sailcopw.py": {
+    "source": "examples/mp/modeling/sailcopw.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 78450.0,
+      "piecewise_cost": 78250.0,
+      "inventory_cost": 200.0
+    }
+  },
+  "models/mp/modeling/production.py": {
+    "source": "examples/mp/modeling/production.py",
+    "kind": "executed",
+    "note": "Same model as mp/jupyter/pasta_production.ipynb.",
+    "expected": {
+      "objective": 372.0,
+      "inside_cost": 24.0,
+      "outside_cost": 348.0
+    }
+  },
+  "models/mp/modeling/diet.py": {
+    "source": "examples/mp/modeling/diet.py",
+    "kind": "executed",
+    "note": "continuous and max_cost: the script with one-line patches (oracle/variants.json), since the notebooks call CPLEX through scikit-learn/Spark transformers and store no output.",
+    "expected": {
+      "objective": 2.87,
+      "continuous": 2.6904091716962637,
+      "max_cost": 9.902789438050101
+    }
+  },
+  "models/mp/modeling/sport_scheduling.py": {
+    "source": "examples/mp/modeling/sport_scheduling.py",
+    "kind": "executed",
+    "note": "95032 is published in mp/workflow/populate.py for the same model (4440 variables, above the docplex size limit); 260 was obtained by running mp/jupyter/sports_scheduling.ipynb.",
+    "expected": {
+      "objective": 95032.0,
+      "notebook_objective": 260.0
+    }
+  },
+  "models/mp/modeling/nurses.py": {
+    "source": "examples/mp/modeling/nurses.py",
+    "kind": "executed",
+    "note": "Above the docplex size limit; the upstream model was exported by docplex and solved with HiGHS (oracle/run_upstream.py).",
+    "expected": {
+      "objective": 29974.5,
+      "ranked": [
+        29736.0,
+        14.5,
+        224.0
+      ]
+    }
+  },
+  "models/mp/workflow/load_balancing.py": {
+    "source": "examples/mp/workflow/load_balancing.py",
+    "kind": "executed",
+    "note": "Above the docplex size limit; the upstream model was exported by docplex and solved with HiGHS (oracle/run_upstream.py).",
+    "expected": {
+      "objective": [
+        2,
+        52,
+        82
+      ]
+    }
+  },
+  "models/mp/workflow/lagrangian_relaxation.py": {
+    "source": "examples/mp/workflow/lagrangian_relaxation.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 46.0,
+      "lagrangian_objective": 46.0,
+      "converged": true
+    }
+  },
+  "models/mp/workflow/cutstock.py": {
+    "source": "examples/mp/workflow/cutstock.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 46.25
+    }
+  },
+  "models/mp/callbacks/branch_callback.py": {
+    "source": "examples/mp/callbacks/branch_callback.py",
+    "kind": "executed",
+    "note": "Several optimal boards exist.",
+    "expected": {
+      "objective": 18.0
+    }
+  },
+  "models/mp/callbacks/cut_callback.py": {
+    "source": "examples/mp/callbacks/cut_callback.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 843.0,
+      "lazy_objective": 843.0,
+      "fixed_cost": 520.0
+    }
+  },
+  "models/mp/callbacks/heuristic_callback.py": {
+    "source": "examples/mp/callbacks/heuristic_callback.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 499.0
+    }
+  },
+  "models/mp/callbacks/incumbent_callback.py": {
+    "source": "examples/mp/callbacks/incumbent_callback.py",
+    "kind": "executed",
+    "note": "Run with 9 and 5 rows (oracle/variants.json); the 11 rows of the script need several minutes (optimum 22).",
+    "expected": {
+      "objective": 17.0,
+      "rows_5": 8.0
+    }
+  },
+  "models/mp/jupyter/benders_decomposition.py": {
+    "source": "examples/mp/jupyter/Benders_decomposition.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 45.0,
+      "benders_objective": 45.0,
+      "benders_bound": 45.0
+    }
+  },
+  "models/mp/jupyter/boxes.py": {
+    "source": "examples/mp/jupyter/boxes.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objectives": [
+        8858.0,
+        8878.0,
+        9078.0
+      ]
+    }
+  },
+  "models/mp/jupyter/chicago_coffee_shops.py": {
+    "source": "examples/mp/jupyter/chicago_coffee_shops.ipynb",
+    "kind": "executed",
+    "note": "Both sides read data/chicago_libraries.json, because the download address of the notebook is no longer served. Above the docplex size limit; the upstream model was exported by docplex and solved with HiGHS (oracle/run_upstream.py).",
+    "expected": {
+      "objective": 215.728948712123
+    }
+  },
+  "models/mp/jupyter/efficient.py": {
+    "source": "examples/mp/jupyter/efficient.ipynb",
+    "kind": "executed",
+    "note": "The notebook never solves the model; build_bench_model7(100) was built and solved.",
+    "expected": {
+      "objective": 3.0
+    }
+  },
+  "models/mp/jupyter/green_truck.py": {
+    "source": "examples/mp/jupyter/green_truck.ipynb",
+    "kind": "executed",
+    "note": "Both sides read the generated instance data/trucking.json.",
+    "expected": {
+      "objective": 41180.0
+    }
+  },
+  "models/mp/jupyter/incremental_modeling.py": {
+    "source": "examples/mp/jupyter/incremental_modeling.ipynb",
+    "kind": "executed",
+    "expected": {
+      "base": 20600.0,
+      "new_bounds": 19940.0,
+      "hybrid": 19950.0,
+      "faster_painting": 21900.0,
+      "with_polishing": null,
+      "relaxation": 235.0,
+      "objective": 14700.0
+    }
+  },
+  "models/mp/jupyter/infeasible.py": {
+    "source": "examples/mp/jupyter/infeasible.ipynb",
+    "kind": "executed",
+    "note": "The notebook imports Priority from a module that no longer has it; the import was corrected.",
+    "expected": {
+      "cyclic": {
+        "relaxation": 3.0,
+        "min_z": 0.0
+      },
+      "pasta": {
+        "original": 31.0,
+        "doubled": null,
+        "equal": {
+          "objective": 62.0,
+          "flour": 4.0,
+          "kluski": 0.0
+        },
+        "priorities": {
+          "objective": 57.2,
+          "flour": 0.0,
+          "kluski": 8.0
+        }
+      },
+      "small_integer": {
+        "sum": 2.0,
+        "bounds": 2.0
+      }
+    }
+  },
+  "models/mp/jupyter/logical_cts.py": {
+    "source": "examples/mp/jupyter/logical_cts.ipynb",
+    "kind": "executed",
+    "expected": {
+      "posted": 3.0,
+      "not_posted": 8.0,
+      "implication": 4.0,
+      "either_or": 12.0,
+      "exactly_one": 903.0,
+      "with_preference": 902.0,
+      "negation": 6.0,
+      "without_negation": 8.0,
+      "not_equal": 5.0,
+      "equivalence": 7.0,
+      "free": 200.0,
+      "indicator": 103.14,
+      "if_then_100": 2403.14,
+      "if_then_2": 118.0
+    }
+  },
+  "models/mp/jupyter/marketing_campaign.py": {
+    "source": "examples/mp/jupyter/marketing_campaign.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 844.4226000000001,
+      "offers": 20,
+      "spent": 460.0
+    }
+  },
+  "models/mp/jupyter/mining_pandas.py": {
+    "source": "examples/mp/jupyter/mining_pandas.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 161.4375,
+      "revenue": 214.6738,
+      "royalties": 53.2363,
+      "with_forced_stops": 157.9355
+    }
+  },
+  "models/mp/jupyter/nurses_pandas.py": {
+    "source": "examples/mp/jupyter/nurses_pandas.ipynb",
+    "kind": "executed",
+    "note": "The saved notebook output (28824 and 28840.75) belongs to an older version of nurses_data.xls; the values here come from running the notebook on the file in the repository. Above the docplex size limit; the upstream model was exported by docplex and solved with HiGHS (oracle/run_upstream.py).",
+    "expected": {
+      "objective": 29508.0,
+      "salary_plus_deviation": 29509.9375,
+      "min_deviation": 1.0,
+      "fair_then_cheap": 29584.0,
+      "cheap_then_fair": 1.9375
+    }
+  },
+  "models/mp/jupyter/oil_blending.py": {
+    "source": "examples/mp/jupyter/oil_blending.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 287750.0,
+      "revenue": 830000.0,
+      "oil_cost": 487500.0,
+      "production_cost": 54000.0,
+      "advert_cost": 750.0
+    }
+  },
+  "models/mp/jupyter/ucp_pandas.py": {
+    "source": "examples/mp/jupyter/ucp_pandas.ipynb",
+    "kind": "executed",
+    "note": "Zero gap; the saved output has 14213082.064, 3399032 and 8887433.859 at the default gap. The frontier uses 4 steps instead of 50; HiGHS reached its time limit at the third point without improving the value. Above the docplex size limit; the upstream model was exported by docplex and solved with HiGHS (oracle/run_upstream.py).",
+    "expected": {
+      "objective": 14213082.0639,
+      "min_co2": 3398912.0,
+      "min_economic": 8886788.6474,
+      "frontier": [
+        12436819.41689372,
+        11154249.534780815,
+        10249592.659913305,
+        9473997.834985195
+      ]
+    }
+  },
+  "models/mp/jupyter/tutorials/linear_programming.py": {
+    "source": "examples/mp/jupyter/tutorials/Linear_Programming.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 20600.0,
+      "production": {
+        "desk": 300.0,
+        "cell": 850.0
+      },
+      "infeasible_with_1100_desk": true,
+      "with_overtime": 22253.333333333332,
+      "assembly_440": 22333.333333333336,
+      "reduced_costs": {
+        "desk": 0.0,
+        "cell": 0.0
+      }
+    }
+  },
+  "models/mp/jupyter/tutorials/telephone_integer.py": {
+    "source": "examples/mp/jupyter/tutorials/Beyond_Linear_Programming.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 23200.0,
+      "new_machine": true,
+      "lp": 20948.166666666668,
+      "ip": 20947.4,
+      "branch_and_bound": 11.0
+    }
+  },
+  "models/mp/jupyter/tutorials/transportation.py": {
+    "source": "examples/mp/jupyter/tutorials/Beyond_Linear_Programming.ipynb",
+    "kind": "derived",
+    "note": "As executed, the notebook returns 0: its last minimize() call lost the summation index and only costs arc 2-5. 47 was computed with scipy for the total cost described in the text (oracle/derived_mp.py).",
+    "expected": {
+      "objective": 47.0
+    }
+  },
+  "models/mp/jupyter/tutorials/portfolio.py": {
+    "source": "examples/mp/jupyter/tutorials/Beyond_Linear_Programming.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 0.4055773494035619,
+      "frontier": [
+        0.2810525220944995,
+        0.28105252214416493,
+        0.28105252225011296,
+        0.3081859086963834,
+        0.4055773494035619,
+        0.5503435250054383,
+        0.7417945731282679,
+        0.9798459646928747,
+        1.2598935443762471,
+        1.581375554044379,
+        1.944223594608002,
+        2.346959233133495,
+        2.78898505456257,
+        3.2707284094234144,
+        3.7925039953892234,
+        4.354311810128467
+      ]
+    }
+  },
+  "models/mp/jupyter/sktrans/increasing_sequence.py": {
+    "source": "examples/mp/jupyter/sktrans/transformers.ipynb",
+    "kind": "derived",
+    "note": "Closed form: x_1 = 1 and every step adds 1. The notebook stores no output.",
+    "expected": {
+      "objective": 12.0,
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    }
+  }
+}

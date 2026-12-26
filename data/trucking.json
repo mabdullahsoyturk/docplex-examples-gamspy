@@ -1,0 +1,70 @@
+{
+  "Parameters": {"maxTrucks": 100, "maxVolume": 5000},
+  "Hubs": [
+    {"name": "north"},
+    {"name": "south"}
+  ],
+  "Spokes": [
+    {"name": "spoke1", "minDepTime": 350, "maxArrTime": 1130},
+    {"name": "spoke2", "minDepTime": 340, "maxArrTime": 1030},
+    {"name": "spoke3", "minDepTime": 340, "maxArrTime": 1100},
+    {"name": "spoke4", "minDepTime": 400, "maxArrTime": 1100},
+    {"name": "spoke5", "minDepTime": 390, "maxArrTime": 1200},
+    {"name": "spoke6", "minDepTime": 360, "maxArrTime": 980}
+  ],
+  "TruckTypes": [
+    {"truckType": "large", "capacity": 800, "costPerMile": 16, "milesPerHour": 40},
+    {"truckType": "small", "capacity": 350, "costPerMile": 9, "milesPerHour": 50}
+  ],
+  "LoadTimes": [
+    {"hub": "north", "truckType": "large", "loadTime": 60},
+    {"hub": "north", "truckType": "small", "loadTime": 25},
+    {"hub": "south", "truckType": "large", "loadTime": 60},
+    {"hub": "south", "truckType": "small", "loadTime": 40}
+  ],
+  "Routes": [
+    {"spoke": "spoke1", "hub": "north", "distance": 145},
+    {"spoke": "spoke2", "hub": "north", "distance": 170},
+    {"spoke": "spoke3", "hub": "north", "distance": 170},
+    {"spoke": "spoke4", "hub": "north", "distance": 50},
+    {"spoke": "spoke5", "hub": "north", "distance": 160},
+    {"spoke": "spoke1", "hub": "south", "distance": 120},
+    {"spoke": "spoke2", "hub": "south", "distance": 90},
+    {"spoke": "spoke3", "hub": "south", "distance": 165},
+    {"spoke": "spoke4", "hub": "south", "distance": 175},
+    {"spoke": "spoke5", "hub": "south", "distance": 85},
+    {"spoke": "spoke6", "hub": "south", "distance": 140}
+  ],
+  "Shipments": [
+    {"origin": "spoke1", "destination": "spoke2", "totalVolume": 125},
+    {"origin": "spoke1", "destination": "spoke3", "totalVolume": 450},
+    {"origin": "spoke1", "destination": "spoke4", "totalVolume": 225},
+    {"origin": "spoke1", "destination": "spoke5", "totalVolume": 100},
+    {"origin": "spoke1", "destination": "spoke6", "totalVolume": 100},
+    {"origin": "spoke2", "destination": "spoke1", "totalVolume": 100},
+    {"origin": "spoke2", "destination": "spoke3", "totalVolume": 350},
+    {"origin": "spoke2", "destination": "spoke4", "totalVolume": 300},
+    {"origin": "spoke2", "destination": "spoke5", "totalVolume": 100},
+    {"origin": "spoke2", "destination": "spoke6", "totalVolume": 450},
+    {"origin": "spoke3", "destination": "spoke1", "totalVolume": 250},
+    {"origin": "spoke3", "destination": "spoke2", "totalVolume": 350},
+    {"origin": "spoke3", "destination": "spoke4", "totalVolume": 175},
+    {"origin": "spoke3", "destination": "spoke5", "totalVolume": 250},
+    {"origin": "spoke3", "destination": "spoke6", "totalVolume": 375},
+    {"origin": "spoke4", "destination": "spoke1", "totalVolume": 100},
+    {"origin": "spoke4", "destination": "spoke2", "totalVolume": 300},
+    {"origin": "spoke4", "destination": "spoke3", "totalVolume": 175},
+    {"origin": "spoke4", "destination": "spoke5", "totalVolume": 400},
+    {"origin": "spoke4", "destination": "spoke6", "totalVolume": 275},
+    {"origin": "spoke5", "destination": "spoke1", "totalVolume": 275},
+    {"origin": "spoke5", "destination": "spoke2", "totalVolume": 300},
+    {"origin": "spoke5", "destination": "spoke3", "totalVolume": 175},
+    {"origin": "spoke5", "destination": "spoke4", "totalVolume": 225},
+    {"origin": "spoke5", "destination": "spoke6", "totalVolume": 175},
+    {"origin": "spoke6", "destination": "spoke1", "totalVolume": 350},
+    {"origin": "spoke6", "destination": "spoke2", "totalVolume": 175},
+    {"origin": "spoke6", "destination": "spoke3", "totalVolume": 400},
+    {"origin": "spoke6", "destination": "spoke4", "totalVolume": 275},
+    {"origin": "spoke6", "destination": "spoke5", "totalVolume": 200}
+  ]
+}
